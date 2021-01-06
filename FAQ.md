@@ -11,7 +11,7 @@ A: If you're using the "Player Search" method through the scouting window, make 
 A: At the moment, this is just a visual bug. The NewGAN Manager app is still processing the .rtf file in the background, so just wait it out. Check the `newgan.log` file and scroll to the bottom, then close and reopen it to see if the number is changing. If it is, it's working.
 
 **Q: There is no `Is Newgen` filter under Hidden in the player search, what do I do?**  
-A: You'll need to use the provided search filter under `filters` and stick it in your Football Manager user folder (Win: %userprofile%\Documents\Sports Interactive\Football Manager 2021\filters).  
+A: You'll need to use the provided search filter under `filters` and stick it in your Football Manager user folder (Win: `%userprofile%\Documents\Sports Interactive\Football Manager 2021\filters`).  
 Then go in-game to `Scouting > Player Search > Edit Search`  
 From here click the cog in the bottom left and select `Manage Filters... > Import > Select "is newgen search filter"`.  
 Afterwards click the cog again and select the filter, it should be at the bottom.
