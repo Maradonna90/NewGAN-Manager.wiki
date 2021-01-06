@@ -1,5 +1,8 @@
 This section shows you all steps to find the cause of your problem.
 
+# Check Version
+It is very important that you use the current version of NewGAN-Manager. You can check your version in `Help>About` in the menubar. The current available version is always [here](https://github.com/Maradonna90/NewGAN-Manager/releases/latest)
+
 # Check RTF-File
 At first check your exported RTF-File if it holds content and has the appropriate structure. It should look similar to this:
 ```
