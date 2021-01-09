@@ -16,5 +16,5 @@ Then go in-game to `Scouting > Player Search > Edit Search`
 From here click the cog in the bottom left and select `Manage Filters... > Import > Select "is newgen search filter"`.  
 Afterwards click the cog again and select the filter, it should be at the bottom.
 
-**Q: What does "has no faces left for mapping. Skipping player" mean?**
+**Q: What does "has no faces left for mapping. Skipping player" mean?**  
 A: It simply means that you ran out of images to map to players. Either allow duplicate mapping or add more pictures in the ethnicity folder.
