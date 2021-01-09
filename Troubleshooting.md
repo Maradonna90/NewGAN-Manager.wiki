@@ -30,6 +30,8 @@ At first check your exported RTF-File if it holds content and has the appropriat
 | ----------------------------------------------------------------------------------------------------------------| ^M
 ```
 
+If thats not the case make sure you select the right view before exporting.
+
 # Check config.xml
 Your config.xml should not contain any file-endings and be placed in the Facepack folder. Here an example:
 ```
