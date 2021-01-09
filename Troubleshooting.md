@@ -70,6 +70,6 @@ In your FM settings, make sure you clear your cache on every `Skin Reload`.
 Provide us with your `config.xml` and your RTF-File and send them to `SAGKRZealandReport@gmail.com`. Ideally you also provide the `newgan.log` from `%localappdata%\Programs\NewGAN Manager\`
 
 The location of newgan.log depends on your OS  
-**Windows**: `%localappdata%\Programs\NewGAN Manager\`  
-**Mac**: `/Applications/NewGAN Manager.app/Contents/Resources/app_packages/`  
+**Windows**: `%localappdata%\Programs\NewGAN-Manager\`  
+**Mac**: `/Applications/NewGAN-Manager.app/Contents/Resources/app_packages/`  
 **Linux**: wherever you place the `NewGAN_Manager-*.AppImage` file and execute it.  
